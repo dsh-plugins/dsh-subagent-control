@@ -1,0 +1,10 @@
+{
+  "name": "@dsh-plugin/dsh-subagent-control",
+  "latest": "0.0.1",
+  "publishedAt": "2026-11-13T18:07:52.344Z",
+  "dist": {
+    "tarball": "https://registry.npmjs.org/@dsh-plugin/dsh-subagent-control/-/dsh-subagent-control-0.0.1.tgz",
+    "integrity": "sha512-ctKee3s45GbK9gIKVSzV95BQxmZ0KSj5STebbYxRsntqp+skgNcj9uapIfj4lLvoEiqxB8fMpFNf3tqCq8HZRA==",
+    "unpackedSize": 72991
+  }
+}
