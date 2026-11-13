@@ -58,14 +58,28 @@ mclans-grok/grok-4.6 · 上下文 30%（158k/524k） · 累计用量 1.5M tok ·
 
 ## 安装
 
-```sh
+从 GitHub 源安装（已提交构建产物，无需授权构建脚本）：
+
+```bash
 dsh plugin --profile web add github:dsh-plugins/dsh-subagent-control
 ```
 
-本地开发用链接：
+也可以克隆后按本地目录安装：
 
-```sh
-dsh plugin --profile web add link:/path/to/dsh-subagent-control
+```bash
+git clone https://github.com/dsh-plugins/dsh-subagent-control
+dsh plugin --profile web add ./dsh-subagent-control
+```
+
+或在 DSH Web 的「插件」管理页安装。
+
+本地构建：
+
+```bash
+pnpm install
+pnpm typecheck
+pnpm test
+pnpm build
 ```
 
 ## 配置
