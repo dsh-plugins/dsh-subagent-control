@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "子代理控制",
+    "description": "注册 subagent_status 观测子代理的工作摘要、上下文占用与模型路由，注册 subagent_control 对其执行压缩、切换模型、中断与唤醒。"
+  }
+}

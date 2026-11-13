@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent control",
+    "description": "Registers subagent_status to inspect a subagent's work digest, context occupancy and model route, and subagent_control to compact, re-route, interrupt or wake it."
+  }
+}
